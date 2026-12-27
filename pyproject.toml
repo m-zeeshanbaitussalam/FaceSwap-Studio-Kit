@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faceswap-studio-kit"
+version = "1.0.0"
+description = "Dataset quality scorer, duplicate remover, hardware advisor, and command planner for deepfakes/faceswap."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Muhammad Zeeshan" }]
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24.0",
+    "opencv-python>=4.8.0",
+]
+
+[project.scripts]
+fs-kit = "faceswap_kit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
